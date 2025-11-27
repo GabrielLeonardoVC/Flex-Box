@@ -1,0 +1,95 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #fff;
+    margin: 60px;
+    padding: 30px;
+    color: #111;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.button {
+    background: #111;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #000000;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.7fr;
+    gap: 30px;
+}
+
+.post {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.post img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.post .data {
+    color: #888;
+    font-size: 0.9em;
+    display: block;
+    margin: 8px 0;
+}
+
+.post h2 {
+    color: #111;
+    font-size: 1.1em;
+    border-left: 3px solid #ffffff;
+    padding-left: 8px;
+}
+
+.post p {
+    color: #555;
+    font-size: 0.95em;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.mini-post {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.mini-post img {
+    width: 80px;
+    height: 55px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.mini-post .data {
+    color: #ffffff;
+    font-size: 0.8em;
+}
+
+.mini-post p {
+    font-size: 0.9em;
+    color: #111;
+    line-height: 1.2em;
+}
